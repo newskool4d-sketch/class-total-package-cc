@@ -1,0 +1,8 @@
+name: class-total-package-cc
+version: 1.0.0
+description: |
+  Claude Code용 선택형 수업 모듈 패키지.
+  판서·마인드맵·PBL·수행평가를 선택 조합하고
+  HWPX 문서 변환까지 병행하는 수업 설계 번들 스킬.
+skills:
+  - class-total-package-cc
