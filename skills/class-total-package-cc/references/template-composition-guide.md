@@ -8,9 +8,13 @@ Do not start from a blank page when a linked module already has a strong reusabl
 
 ## Linked template packs
 
+> **전제 조건:** 아래 템플릿 팩은 해당 스킬(`pbl-lesson-designer`, `inquiry-report-assessment`)이
+> `~/.claude/plugins/`에 설치되어 있을 경우에만 적용 가능합니다.
+> 미설치 시 템플릿 없이 자유 형식으로 생성합니다.
+
 ### PBL
 
-From `pbl-lesson-designer`:
+From `pbl-lesson-designer` (설치된 경우에만 적용):
 
 - `pbl-template-pack.md`
 
@@ -25,7 +29,7 @@ Recommended outputs:
 
 ### Inquiry-report assessment
 
-From `inquiry-report-assessment`:
+From `inquiry-report-assessment` (설치된 경우에만 적용):
 
 - `inquiry-report-template-pack.md`
 - `inquiry-report-template-pack-middle.md`

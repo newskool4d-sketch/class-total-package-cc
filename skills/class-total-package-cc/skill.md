@@ -108,7 +108,7 @@ metadata:
 > ```
 > **N**: Markdown 파일로 완료됩니다.
 
-> ⚠️ HWPX 변환은 Windows 환경 + 한글(HWP) 설치 + `pip install pywin32` 필요
+> [주의] HWPX 변환은 Windows 환경 + 한글(HWP) 설치 + `pip install pywin32` 필요
 ---
 
 ## 품질 체크리스트

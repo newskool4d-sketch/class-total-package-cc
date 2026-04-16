@@ -20,7 +20,7 @@ Claude Code용 선택형 수업 모듈 패키지 플러그인.
 
 ```bash
 # Claude Code 플러그인 폴더에 클론
-git clone https://github.com/yourusername/class-total-package-cc \
+git clone https://github.com/Inspector_Hongssam/class-total-package-cc \
   ~/.claude/plugins/class-total-package-cc
 ```
 
