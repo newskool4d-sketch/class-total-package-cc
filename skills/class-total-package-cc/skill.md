@@ -1,6 +1,6 @@
 ---
 name: class-total-package-cc
-description: Use when the user wants a Korean lesson package that selectively combines teaching modules — board-writing, mind map, PBL, and inquiry-report assessment. Trigger for: 수업 토탈 패키지, 수업팩, 수업 번들, 판서+마인드맵+PBL 묶기, 수행평가까지 포함한 수업 설계, 선택형 수업 모듈 구성, class-total-package-cc.
+description: "Use when the user wants a Korean lesson package that selectively combines teaching modules — board-writing, mind map, PBL, and inquiry-report assessment. Trigger for: 수업 토탈 패키지, 수업팩, 수업 번들, 판서+마인드맵+PBL 묶기, 수행평가까지 포함한 수업 설계, 선택형 수업 모듈 구성, class-total-package-cc."
 metadata:
   short-description: Claude Code용 선택형 수업 모듈 패키지 번들 스킬 (HWPX 변환 포함)
 ---
