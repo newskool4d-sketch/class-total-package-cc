@@ -41,9 +41,16 @@ metadata:
 ## 모듈 인보크 규칙
 
 - `판서` 요청 → `board-writing-generator` 로직 적용
-- `마인드맵` 요청 → `mindmap-html-generator` 로직 적용
+- `마인드맵` 요청 → `mindmap-html-generator` 로직 적용 (아래 subject 전달 규칙 적용)
 - `PBL` 요청 → `pbl-lesson-designer` 로직 적용
 - `수행평가`, `탐구 보고서`, `평가 기준` 요청 → `inquiry-report-assessment` 로직 적용
+
+### mindmap subject 전달 규칙
+
+`mindmap-html-generator` 호출 시:
+1. 수업 주제·교과명에서 subject를 감지하여 `data-subject` 값으로 전달
+2. 교과 미확인 시 mindmap 스킬 내부 키워드 감지에 위임 (별도 확인 불필요)
+3. subject가 명시된 경우 패키지 개요에 `테마: {교과}` 한 줄로 표시
 
 모듈명 없이 패키지 요청 시 아래 매트릭스로 추론:
 
